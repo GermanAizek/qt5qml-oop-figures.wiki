@@ -27,6 +27,6 @@ sudo apt-get install git cmake qt5-default qtdeclarative5-dev
 git clone --recurse-submodules https://github.com/GermanAizek/qt5qml-oop-figures.git
 cd qt5qml-oop-figures/container_figures
 mkdir build && cd build
-cmake ../sources
+cmake ..
 make
 ```
